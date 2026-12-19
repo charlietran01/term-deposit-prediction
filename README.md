@@ -3,7 +3,6 @@
 **KNN vs. support vector machines on the UCI Bank Marketing dataset (R)**
 
 Charlie Tran · MATH 4323 course project, University of Houston, Fall 2024
-Team project with Jesus Leon, Diego Gutierrez, and John Kriekenbeek.
 
 ---
 
